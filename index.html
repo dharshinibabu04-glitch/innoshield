@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>InnoShield — Forgery Analysis Portal</title>
+  <link rel="stylesheet" href="static/css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     SIDEBAR
+══════════════════════════════════════════ -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-icon">🛡</div>
+    <div class="logo-text">
+      <span class="logo-main">Inno<span class="logo-accent">Shield</span></span>
+      <span class="logo-sub">Forgery Analysis Portal</span>
+    </div>
+  </div>
+
+  <nav class="sidebar-nav">
+    <div class="nav-group">
+      <a href="#" class="nav-item active" data-page="dashboard">
+        <span class="nav-icon">🏠</span>
+        <span>Dashboard</span>
+      </a>
+      <a href="#" class="nav-item" data-page="about">
+        <span class="nav-icon">ℹ️</span>
+        <span>About</span>
+      </a>
+      <a href="#" class="nav-item" data-page="mydocs">
+        <span class="nav-icon">📄</span>
+        <span>My Documents</span>
+      </a>
+      <a href="#" class="nav-item" data-page="scan">
+        <span class="nav-icon">🔬</span>
+        <span>Scan & Verify</span>
+      </a>
+      <a href="#" class="nav-item" data-page="share">
+        <span class="nav-icon">🔗</span>
+        <span>Share</span>
+      </a>
+      <a href="#" class="nav-item" data-page="access">
+        <span class="nav-icon">🔐</span>
+        <span>Access</span>
+      </a>
+      <a href="#" class="nav-item" data-page="profile">
+        <span class="nav-icon">👤</span>
+        <span>Profile</span>
+      </a>
+    </div>
+    <div class="nav-group nav-bottom">
+      <a href="#" class="nav-item" data-page="settings">
+        <span class="nav-icon">⚙️</span>
+        <span>Settings</span>
+      </a>
+      <a href="#" class="nav-item logout">
+        <span class="nav-icon">🚪</span>
+        <span>Log Out</span>
+      </a>
+    </div>
+  </nav>
+</aside>
+
+<!-- ══════════════════════════════════════════
+     MAIN CONTENT
+══════════════════════════════════════════ -->
+<main class="main-content">
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="hamburger" onclick="toggleSidebar()">☰</button>
+      <div class="topbar-title">
+        <h1 id="pageTitle">Dashboard</h1>
+        <span id="pageCrumb">Home / Dashboard</span>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <div class="topbar-badge">
+        <span class="badge-dot green"></span>
+        <span>System Operational</span>
+      </div>
+      <div class="topbar-user">
+        <div class="user-avatar">D</div>
+        <span>Dharshini</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── PAGE: DASHBOARD ── -->
+  <div class="page active" id="page-dashboard">
+
+    <!-- HERO -->
+    <section class="hero-section">
+      <div class="hero-text">
+        <div class="hero-tag">
+          <span class="tag-dot"></span>
+          Explainable Forensic Intelligence
+        </div>
+        <h2 class="hero-title">
+          Detect Document<br/>
+          <span class="hero-highlight">Manipulation</span>
+        </h2>
+        <p class="hero-desc">Rule-based forensic checks combined with confidence scoring — honest, explainable results for every document you upload.</p>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="stat-num orange">12+</span>
+            <span class="stat-label">Forensic Checks</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-num pink">&lt;5s</span>
+            <span class="stat-label">Analysis Time</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-num green">6</span>
+            <span class="stat-label">Document Types</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-num yellow">SHA-256</span>
+            <span class="stat-label">Integrity Hash</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-illustration">
+        <div class="shield-graphic">
+          <div class="shield-outer">
+            <div class="shield-inner">
+              <span class="shield-icon">🛡</span>
+              <span class="shield-label">PROTECTED</span>
+            </div>
+          </div>
+          <div class="orbit orbit-1"><div class="orbit-dot orange"></div></div>
+          <div class="orbit orbit-2"><div class="orbit-dot pink"></div></div>
+          <div class="orbit orbit-3"><div class="orbit-dot green"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK STATS -->
+    <section class="stats-row">
+      <div class="stat-card orange-card">
+        <div class="stat-card-icon">📊</div>
+        <div class="stat-card-info">
+          <span class="stat-card-num">24</span>
+          <span class="stat-card-label">Total Analyses</span>
+        </div>
+      </div>
+      <div class="stat-card pink-card">
+        <div class="stat-card-icon">⚠️</div>
+        <div class="stat-card-info">
+          <span class="stat-card-num">7</span>
+          <span class="stat-card-label">Forgeries Detected</span>
+        </div>
+      </div>
+      <div class="stat-card green-card">
+        <div class="stat-card-icon">✅</div>
+        <div class="stat-card-info">
+          <span class="stat-card-num">17</span>
+          <span class="stat-card-label">Authentic Docs</span>
+        </div>
+      </div>
+      <div class="stat-card yellow-card">
+        <div class="stat-card-icon">⏱</div>
+        <div class="stat-card-info">
+          <span class="stat-card-num">3.2s</span>
+          <span class="stat-card-label">Avg. Speed</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- UPLOAD SECTION -->
+    <section class="upload-section" id="uploadSection">
+      <div class="section-header">
+        <h3>📁 General Document Upload</h3>
+        <p>Upload any document for instant forensic analysis</p>
+      </div>
+
+      <div class="upload-layout">
+
+        <!-- LEFT: Upload Box -->
+        <div class="upload-box-area">
+          <div class="upload-dropzone" id="dropzone">
+            <div class="dropzone-inner">
+              <div class="dropzone-icon">📂</div>
+              <h4>Drop your document here</h4>
+              <p>or click to browse files</p>
+              <p class="file-types">PDF · JPG · PNG · DOCX · TIFF</p>
+              <label class="btn-choose" for="fileInput">
+                Choose File
+              </label>
+              <input type="file" id="fileInput" accept=".pdf,.jpg,.jpeg,.png,.docx,.tiff,.tif" style="display:none"/>
+            </div>
+            <div class="file-selected" id="fileSelected" style="display:none">
+              <div class="file-info">
+                <span class="file-icon-big">📄</span>
+                <div>
+                  <div class="file-name" id="fileName">document.pdf</div>
+                  <div class="file-size" id="fileSize">2.4 MB</div>
+                </div>
+                <button class="file-remove" onclick="removeFile()">✕</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Document Type Selector -->
+          <div class="doctype-section">
+            <h4>📋 Select Document Type</h4>
+            <div class="doctype-grid">
+              <button class="doctype-btn active" data-type="banking" onclick="selectDocType(this)">
+                <span>🏦</span>
+                <span>Banking</span>
+              </button>
+              <button class="doctype-btn" data-type="education" onclick="selectDocType(this)">
+                <span>🎓</span>
+                <span>Education</span>
+              </button>
+              <button class="doctype-btn" data-type="legal" onclick="selectDocType(this)">
+                <span>⚖️</span>
+                <span>Legal</span>
+              </button>
+              <button class="doctype-btn" data-type="medical" onclick="selectDocType(this)">
+                <span>🏥</span>
+                <span>Medical</span>
+              </button>
+              <button class="doctype-btn" data-type="government" onclick="selectDocType(this)">
+                <span>🏛</span>
+                <span>Gov. ID</span>
+              </button>
+              <button class="doctype-btn" data-type="other" onclick="selectDocType(this)">
+                <span>📎</span>
+                <span>Other</span>
+              </button>
+            </div>
+          </div>
+
+          <button class="btn-analyze" id="analyzeBtn" onclick="runAnalysis()">
+            🔬 Run Forensic Analysis
+          </button>
+        </div>
+
+        <!-- RIGHT: Results Panel -->
+        <div class="results-panel" id="resultsPanel">
+          <div class="results-header">
+            <h4>🧪 Analysis Console</h4>
+            <span class="results-status" id="resultsStatus">STANDBY</span>
+          </div>
+
+          <!-- Standby screen -->
+          <div class="standby-screen" id="standbyScreen">
+            <div class="standby-icon">🔍</div>
+            <p>Upload a document and click<br/><strong>Run Forensic Analysis</strong><br/>to see real results</p>
+          </div>
+
+          <!-- Analysis in progress -->
+          <div class="analysis-running" id="analysisRunning" style="display:none">
+            <div class="module-bars">
+              <div class="module-row">
+                <span class="module-name">📋 Metadata</span>
+                <div class="bar-track"><div class="bar-fill orange-bar" id="barMeta" style="width:0%"></div></div>
+                <span class="bar-score" id="scoreMeta">—</span>
+              </div>
+              <div class="module-row">
+                <span class="module-name">🖼 ELA + CNN</span>
+                <div class="bar-track"><div class="bar-fill pink-bar" id="barImg" style="width:0%"></div></div>
+                <span class="bar-score" id="scoreImg">—</span>
+              </div>
+              <div class="module-row">
+                <span class="module-name">👤 Biometric</span>
+                <div class="bar-track"><div class="bar-fill green-bar" id="barSig" style="width:0%"></div></div>
+                <span class="bar-score" id="scoreSig">—</span>
+              </div>
+              <div class="module-row">
+                <span class="module-name">📝 Font + Text</span>
+                <div class="bar-track"><div class="bar-fill yellow-bar" id="barTxt" style="width:0%"></div></div>
+                <span class="bar-score" id="scoreTxt">—</span>
+              </div>
+            </div>
+
+            <div class="evidence-console" id="evidenceConsole">
+              <div class="console-header">📋 Evidence Log</div>
+              <div class="console-body" id="consoleBody"></div>
+            </div>
+
+            <div class="hash-display" id="hashDisplay">
+              <div class="hash-row">
+                <span class="hash-label">SHA-256 Hash</span>
+                <span class="hash-val" id="hashVal">—</span>
+              </div>
+              <div class="hash-row">
+                <span class="hash-label">Blockchain</span>
+                <span class="hash-chain" id="chainStatus">NOT COMMITTED</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Final Verdict -->
+          <div class="verdict-card" id="verdictCard" style="display:none">
+            <div class="verdict-label">FINAL VERDICT</div>
+            <div class="verdict-value" id="verdictValue">—</div>
+            <div class="verdict-bar-wrap">
+              <div class="verdict-bar" id="verdictBar"></div>
+            </div>
+            <div class="verdict-confidence" id="verdictConfidence">Confidence: —</div>
+            <div class="verdict-ref" id="verdictRef"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW INNOSHIELD WORKS -->
+    <section class="how-section">
+      <div class="section-header">
+        <h3>⚙️ How InnoShield Works</h3>
+        <p>Four forensic layers working together</p>
+      </div>
+      <div class="how-grid">
+        <div class="how-card orange-border">
+          <div class="how-num">01</div>
+          <div class="how-icon">📤</div>
+          <h4>Upload & Hash</h4>
+          <p>Document is ingested and SHA-256 hash computed immediately for integrity baseline.</p>
+        </div>
+        <div class="how-card pink-border">
+          <div class="how-num">02</div>
+          <div class="how-icon">🔬</div>
+          <h4>Forensic Scan</h4>
+          <p>Metadata, pixels, signature strokes, and text are all analyzed in parallel.</p>
+        </div>
+        <div class="how-card green-border">
+          <div class="how-num">03</div>
+          <div class="how-icon">🧠</div>
+          <h4>AI Scoring</h4>
+          <p>CNN and ML models produce confidence-weighted forgery probability scores.</p>
+        </div>
+        <div class="how-card yellow-border">
+          <div class="how-num">04</div>
+          <div class="how-icon">⛓</div>
+          <h4>Blockchain Seal</h4>
+          <p>Final verdict and hash are sealed on an immutable blockchain ledger.</p>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- end dashboard page -->
+
+  <!-- ── PAGE: ABOUT ── -->
+  <div class="page" id="page-about">
+    <section class="inner-page">
+      <div class="inner-hero orange-bg">
+        <h2>About InnoShield</h2>
+        <p>Enterprise-grade AI document forgery detection for law enforcement, banking, insurance, and government agencies.</p>
+      </div>
+      <div class="about-cards">
+        <div class="about-card">
+          <span class="about-icon">🎯</span>
+          <h4>Our Mission</h4>
+          <p>Make forensic document verification accessible, transparent, and court-admissible for organizations worldwide.</p>
+        </div>
+        <div class="about-card">
+          <span class="about-icon">🔬</span>
+          <h4>Our Technology</h4>
+          <p>Combining CNN deep learning, OpenCV image forensics, cryptographic hashing, and blockchain immutability.</p>
+        </div>
+        <div class="about-card">
+          <span class="about-icon">⚖️</span>
+          <h4>Legal Ready</h4>
+          <p>All reports include explainable evidence chains suitable for submission in legal and compliance proceedings.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ── PAGE: MY DOCUMENTS ── -->
+  <div class="page" id="page-mydocs">
+    <section class="inner-page">
+      <div class="inner-hero pink-bg">
+        <h2>My Documents</h2>
+        <p>History of all your forensic analysis submissions</p>
+      </div>
+      <div class="docs-table-wrap">
+        <table class="docs-table">
+          <thead>
+            <tr>
+              <th>Reference ID</th>
+              <th>Document</th>
+              <th>Type</th>
+              <th>Date</th>
+              <th>Verdict</th>
+              <th>Confidence</th>
+            </tr>
+          </thead>
+          <tbody id="docsTableBody">
+            <tr class="empty-row">
+              <td colspan="6">No documents analyzed yet. Go to Dashboard to upload your first document.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- ── PAGE: SCAN & VERIFY ── -->
+  <div class="page" id="page-scan">
+    <section class="inner-page">
+      <div class="inner-hero green-bg">
+        <h2>Scan & Verify</h2>
+        <p>Verify a document hash against the blockchain ledger</p>
+      </div>
+      <div class="verify-box">
+        <h4>Enter Document Hash</h4>
+        <div class="verify-input-row">
+          <input type="text" id="verifyHash" placeholder="Enter SHA-256 hash (64 characters)..." class="verify-input"/>
+          <button class="btn-verify" onclick="verifyHash()">Verify →</button>
+        </div>
+        <div class="verify-result" id="verifyResult" style="display:none"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ── PAGE: PROFILE ── -->
+  <div class="page" id="page-profile">
+    <section class="inner-page">
+      <div class="inner-hero yellow-bg">
+        <h2>Profile</h2>
+        <p>Your InnoShield account details</p>
+      </div>
+      <div class="profile-card">
+        <div class="profile-avatar">D</div>
+        <div class="profile-info">
+          <h3>Dharshini BK</h3>
+          <p>Forensic Analyst — Level 3</p>
+          <p>Organisation: InnoShield Research</p>
+          <p>Badge: INN-2024-0042</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ── PAGE: SETTINGS ── -->
+  <div class="page" id="page-settings">
+    <section class="inner-page">
+      <div class="inner-hero orange-bg">
+        <h2>Settings</h2>
+        <p>Configure your InnoShield preferences</p>
+      </div>
+      <div class="settings-list">
+        <div class="setting-row">
+          <div>
+            <h4>Flask API Endpoint</h4>
+            <p>URL of the forensic analysis backend</p>
+          </div>
+          <input type="text" class="setting-input" id="apiEndpoint" value="http://localhost:5001"/>
+        </div>
+        <div class="setting-row">
+          <div>
+            <h4>Auto-analyze on Upload</h4>
+            <p>Start analysis immediately after file selection</p>
+          </div>
+          <label class="toggle">
+            <input type="checkbox" id="autoAnalyze"/>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+        <div class="setting-row">
+          <div>
+            <h4>Save to My Documents</h4>
+            <p>Store analysis results in document history</p>
+          </div>
+          <label class="toggle">
+            <input type="checkbox" id="saveDocs" checked/>
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+        <button class="btn-save-settings" onclick="saveSettings()">Save Settings</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- ── PAGE: ACCESS ── -->
+  <div class="page" id="page-access">
+    <section class="inner-page">
+      <div class="inner-hero pink-bg">
+        <h2>Access Control</h2>
+        <p>Manage who can view your forensic reports</p>
+      </div>
+      <div class="access-info">
+        <div class="access-card">
+          <span>🔐</span>
+          <h4>Your API Key</h4>
+          <code>ISK-****-****-****-A3F2</code>
+        </div>
+        <div class="access-card">
+          <span>👥</span>
+          <h4>Shared Access</h4>
+          <p>No reports currently shared</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ── PAGE: SHARE ── -->
+  <div class="page" id="page-share">
+    <section class="inner-page">
+      <div class="inner-hero green-bg">
+        <h2>Share Reports</h2>
+        <p>Share forensic reports securely with colleagues or courts</p>
+      </div>
+      <div class="share-info">
+        <p>Complete an analysis first to generate a shareable report link.</p>
+        <p>All shared reports include full chain of custody documentation.</p>
+      </div>
+    </section>
+  </div>
+
+</main>
+
+<!-- TOAST NOTIFICATION -->
+<div class="toast" id="toast"></div>
+
+<script src="static/js/app.js"></script>
+</body>
+</html>
