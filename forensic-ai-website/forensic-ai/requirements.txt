@@ -1,0 +1,61 @@
+# ForensIQ — Python Requirements
+# Install with: pip install -r requirements.txt
+
+# ── Web Frameworks ──
+flask==3.0.0
+flask-cors==4.0.0
+django==5.0.1
+djangorestframework==3.14.0
+djangorestframework-simplejwt==5.3.1
+django-cors-headers==4.3.1
+
+# ── Task Queue ──
+celery==5.3.4
+redis==5.0.1
+
+# ── Image & Computer Vision ──
+Pillow==10.2.0
+opencv-python-headless==4.9.0.80
+scikit-image==0.22.0
+
+# ── OCR ──
+pytesseract==0.3.10
+easyocr==1.7.1
+
+# ── Machine Learning ──
+numpy==1.26.3
+scipy==1.12.0
+scikit-learn==1.4.0
+xgboost==2.0.3
+torch==2.2.0
+torchvision==0.17.0
+
+# ── NLP ──
+transformers==4.37.2
+nltk==3.8.1
+langdetect==1.0.9
+
+# ── Metadata ──
+ExifRead==3.0.0
+python-magic==0.4.27
+
+# ── Cryptography ──
+cryptography==42.0.2
+pycryptodome==3.20.0
+
+# ── PDF Processing ──
+PyMuPDF==1.23.21
+pdfplumber==0.10.3
+
+# ── Database ──
+# SQLite built-in to Python; for production:
+psycopg2-binary==2.9.9
+
+# ── HTTP ──
+requests==2.31.0
+httpx==0.26.0
+
+# ── Utilities ──
+python-dotenv==1.0.0
+gunicorn==21.2.0
+uvicorn==0.27.0
